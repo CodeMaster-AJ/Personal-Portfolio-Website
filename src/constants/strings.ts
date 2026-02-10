@@ -1,7 +1,7 @@
 class Strings {
   static youtube = "Youtube";
-  static youtubeLink = "https://www.youtube.com/@NEXT_LVL_AJ";
-  static youtubeUsername = "NEXT_LVL_AJ";
+  static youtubeLink = "https://www.youtube.com/@AJ_Vlogsssss";
+  static youtubeUsername = "AJ VLOGS";
 
   static github = "GitHub";
   static githubLink = "https://https://github.com/CodeMaster-AJ";
